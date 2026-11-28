@@ -1,0 +1,15 @@
+<header class="flex flex-wrap items-center justify-between gap-4 border-b p-4">
+  <h1>Header</h1>
+  <div aria-label="Résumé du panier">
+    <span>Panier : {{ panier.nombreArticles() }} produit(s)</span>
+    <span class="ml-4">Total : {{ panier.total() | currency: 'MAD ' }}</span>
+    <button
+      class="ml-4 disabled:opacity-50"
+      type="button"
+      [disabled]="panier.nombreArticles() === 0"
+      (click)="panier.vider()"
+    >
+      Vider
+    </button>
+  </div>
+</header>

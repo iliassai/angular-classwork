@@ -1,5 +1,13 @@
-<h1>The App Component</h1>
-<app-home></app-home>
-<router-outlet />
-<app-task-flow></app-task-flow>
-<app-about></app-about>
+<div class="flex min-h-screen flex-col">
+  <app-header />
+
+  <div class="grid flex-1 md:grid-cols-[12rem_1fr]">
+    <app-aside />
+
+    <main class="p-4">
+      <app-ctalogue />
+    </main>
+  </div>
+
+  <app-footer />
+</div>

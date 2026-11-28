@@ -1,0 +1,9 @@
+<section>
+  <h1>Catalogue</h1>
+
+  <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    @for (product of products(); track product.id) {
+      <app-product-card [product]="product" (add)="add($event)" />
+    }
+  </div>
+</section>

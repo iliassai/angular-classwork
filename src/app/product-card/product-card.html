@@ -1,0 +1,8 @@
+<article class="border p-4">
+  <h2>{{ product().name }}</h2>
+  <p>ID : {{ product().id }}</p>
+  <p>{{ product().price | currency: 'MAD ' }}</p>
+  <button class="mt-2 border px-3 py-1" type="button" (click)="add.emit(product())">
+    Ajouter au panier
+  </button>
+</article>
