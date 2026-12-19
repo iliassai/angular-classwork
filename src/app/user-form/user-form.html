@@ -1,0 +1,6 @@
+<div class="flex max-w-sm flex-col gap-2">
+  <input class="rounded border px-2 py-1" type="email" placeholder="Email"
+    [ngModel]="email()" (ngModelChange)="email.set($event)" />
+  <input class="rounded border px-2 py-1" type="text" placeholder="Name"
+    [ngModel]="name()" (ngModelChange)="name.set($event)" />
+</div>
