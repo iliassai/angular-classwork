@@ -1,6 +1,6 @@
 import { CurrencyPipe } from '@angular/common';
 import { Component, inject } from '@angular/core';
-import { ServicePanier } from '../service-panier';
+import { Panier } from '../services/panier';
 
 @Component({
   imports: [CurrencyPipe],
@@ -9,5 +9,5 @@ import { ServicePanier } from '../service-panier';
   templateUrl: './header.html',
 })
 export class Header {
-  readonly panier = inject(ServicePanier);
+  panier = inject(Panier);
 }

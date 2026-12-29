@@ -1,0 +1,7 @@
+@for (person of persons; track person.name) {
+  <app-person>
+    <h3 person-name>Nom: {{ person.name }}</h3>
+    <p>Email : {{ person.email }}</p>
+    <p person-age>Âge : {{ person.age }} ans</p>
+  </app-person>
+}
