@@ -14,10 +14,6 @@ export class Panier {
   nombreArticles = computed(() => this.panier().length);
   total = computed(() => this.panier().reduce((sum, product) => sum + product.price, 0));
 
-  ajouter(product: Product): void {
-    this.panier.update((items) => [...items, product]);
-  }
-
   vider(): void {
     this.panier.set([]);
   }

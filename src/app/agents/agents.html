@@ -1,0 +1,15 @@
+<section class="p-4">
+  <h2 class="mb-3 text-xl font-bold">Valorant Agents</h2>
+
+  @if (loading()) {
+    <p>Loading agents...</p>
+  } @else if (error()) {
+    <p>{{ error() }}</p>
+  } @else {
+    <ul class="grid grid-cols-[repeat(auto-fill,minmax(10rem,1fr))] gap-2">
+      @for (agent of agents(); track agent.uuid) {
+        <li class="mt-2 border px-3 py-1">{{ agent.displayName }}</li>
+      }
+    </ul>
+  }
+</section>
